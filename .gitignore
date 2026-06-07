@@ -1,0 +1,5 @@
+.vercel
+.gemini
+__pycache__/
+*.mp4
+*.log

@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RFID Smart Attendance System - Interactive Presentation Demo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Futuristic grid and network particles canvas -->
+  <canvas id="grid-canvas"></canvas>
+
+  <header>
+    <div class="logo-container">
+      <h1 class="app-title">RFID Smart Attendance System</h1>
+    </div>
+  </header>
+
+  <main class="app-container">
+    <!-- Left Section: Interactive Video player & Subtitles -->
+    <section class="player-section">
+      
+      <!-- Video Viewport -->
+      <div class="viewport-container" id="player-viewport">
+        
+        <!-- Scene 0: Introduction (Dynamic Canvas and Glitch Text) -->
+        <div class="viewport-scene active" id="scene-0" data-type="intro">
+          <div class="intro-scene-content">
+            <canvas class="intro-particles-canvas" id="intro-canvas"></canvas>
+            <div class="intro-text-wrapper">
+              <div class="intro-title-letters">
+                <div class="intro-letter-card">R<span class="intro-letter-expansion">Radio</span></div>
+                <div class="intro-letter-card">F<span class="intro-letter-expansion">Frequency</span></div>
+                <div class="intro-letter-card">I<span class="intro-letter-expansion">Iden.</span></div>
+                <div class="intro-letter-card">D<span class="intro-letter-expansion">Device</span></div>
+              </div>
+              <h2 class="intro-full-title">Smart Attendance System</h2>
+              <div class="intro-subheading">Secure &bull; Automated &bull; Reliable</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Scene 1: Campus Entrance -->
+        <div class="viewport-scene" id="scene-1" data-type="standard">
+          <img src="Demo/scene1.png.jpg" alt="Campus Entrance" class="scene-img kb-pan-right">
+        </div>
+
+        <!-- Scene 2: Bus Standing Near Gate -->
+        <div class="viewport-scene" id="scene-2" data-type="standard">
+          <img src="Demo/scene2.png.jpeg" alt="Bus Near Gate" class="scene-img kb-zoom-in">
+        </div>
+
+        <!-- Scene 3: Bus Entering Campus -->
+        <div class="viewport-scene" id="scene-3" data-type="standard">
+          <img src="Demo/scene3.png.jpg" alt="Bus Entering Campus" class="scene-img kb-pan-left">
+        </div>
+
+        <!-- Scene 4: Students get down from bus -->
+        <div class="viewport-scene" id="scene-4" data-type="standard">
+          <img src="Demo/scene4.png.jpg" alt="Students Getting Down" class="scene-img kb-zoom-out">
+        </div>
+
+        <!-- Scene 5: Girl walking toward RFID Reader -->
+        <div class="viewport-scene" id="scene-5" data-type="standard">
+          <img src="Demo/scene5.png.jpg" alt="Girl Walking to Reader" class="scene-img kb-pan-right">
+        </div>
+
+        <!-- Scene 6: RFID Card Tap (With Glowing Rings/Tick Overlay) -->
+        <div class="viewport-scene" id="scene-6" data-type="tap-scene">
+          <img src="Demo/scene6.png.jpg" alt="RFID Card Tap" class="scene-img kb-zoom-in">
+          <div class="rfid-tap-overlay" id="scene6-tap-overlay">
+            <div class="radar-ring"></div>
+            <div class="radar-ring" style="animation-delay: 0.4s;"></div>
+            <div class="success-badge">
+              <div class="success-icon">&check;</div>
+              <h3>Attendance Recorded</h3>
+              <p>Successfully Saved</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Scene 7: Split Screen Notification -->
+        <div class="viewport-scene" id="scene-7" data-type="standard">
+          <img src="Demo/scene7.png.png" alt="Split Screen Notification" class="scene-img kb-zoom-out">
+        </div>
+
+        <!-- Scene 8: Final Scene Technical conclusion -->
+        <div class="viewport-scene" id="scene-8" data-type="conclusion">
+          <div class="final-scene-content">
+            <div class="final-left">
+              <h2 class="final-title-glow">RFID Advantage</h2>
+              <p class="final-subtitle" style="margin-bottom: 1.25rem;">Key Benefits of the System</p>
+              
+              <ul class="conclusion-checklist">
+                <li class="checklist-item">
+                  <div class="check-icon">&check;</div>
+                  <div class="checklist-text">Automated Attendance Tracking</div>
+                </li>
+                <li class="checklist-item">
+                  <div class="check-icon">&check;</div>
+                  <div class="checklist-text">Real-Time Parent Notifications</div>
+                </li>
+                <li class="checklist-item">
+                  <div class="check-icon">&check;</div>
+                  <div class="checklist-text">Accurate Student Monitoring</div>
+                </li>
+                <li class="checklist-item">
+                  <div class="check-icon">&check;</div>
+                  <div class="checklist-text">Faster Attendance Management</div>
+                </li>
+                <li class="checklist-item">
+                  <div class="check-icon">&check;</div>
+                  <div class="checklist-text">Secure RFID Authentication</div>
+                </li>
+                <li class="checklist-item">
+                  <div class="check-icon">&check;</div>
+                  <div class="checklist-text">Improved School Safety</div>
+                </li>
+                <li class="checklist-item">
+                  <div class="check-icon">&check;</div>
+                  <div class="checklist-text">Reduced Manual Work</div>
+                </li>
+                <li class="checklist-item">
+                  <div class="check-icon">&check;</div>
+                  <div class="checklist-text">Instant Data Availability</div>
+                </li>
+              </ul>
+            </div>
+            
+            <div class="final-right">
+              <div class="final-right-img-container">
+                <img src="Demo/final.png.png" alt="Technical conclusion layout" class="final-right-img">
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Caption Pane -->
+      <div class="narration-panel">
+        <div class="subtitle-indicator" id="voice-indicator">
+          <div class="indicator-title">VOICE</div>
+          <div class="waveform-animation">
+            <div class="wave-bar"></div>
+            <div class="wave-bar"></div>
+            <div class="wave-bar"></div>
+            <div class="wave-bar"></div>
+            <div class="wave-bar"></div>
+          </div>
+        </div>
+        <div class="subtitles-text" id="narration-text">
+          Loading system presentation. Please click Play to start.
+      </div>
+
+      <div class="media-controls-container">
+        <button class="btn-ctrl btn-main-play" id="btn-play" title="Play presentation">&#9658;</button>
+      </div>
+
+    </section>
+
+
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
